@@ -1,13 +1,13 @@
 // Chapter 0's plates: the reader's schedule (the contents page's plate, mounted here too), a first guess on it, and
 // the shortest proof in the paper as a strip. The bounds come from the dynamic program in the worker; the flat-bound
 // curves from closed forms in kernel.js. Sentences come from say-ch00.js.
-import "./contents.js?v=d73958033e";
-import { B } from "./kernel.js?v=d73958033e";
-import { boundForCost, toDiscrete, belief } from "./model.js?v=d73958033e";
-import { costOf, deadlineOf, labelOf, PRESETS, VIEW, SPARE } from "./schedules-book.js?v=d73958033e";
-import { getChoice, solve, onVisible, liftReady, wireStrips } from "./book.js?v=d73958033e";
-import { frame, line, axes, svg, fmt, keepDrawn, dropAt } from "./chart.js?v=d73958033e";
-import * as S from "./say-ch00.js?v=d73958033e";
+import "./contents.js?v=f03da91dcf";
+import { B } from "./kernel.js?v=f03da91dcf";
+import { boundForCost, toDiscrete, belief } from "./model.js?v=f03da91dcf";
+import { costOf, deadlineOf, labelOf, PRESETS, VIEW, SPARE } from "./schedules-book.js?v=f03da91dcf";
+import { getChoice, solve, onVisible, liftReady, wireStrips } from "./book.js?v=f03da91dcf";
+import { frame, line, axes, svg, fmt, keepDrawn, dropAt } from "./chart.js?v=f03da91dcf";
+import * as S from "./say-ch00.js?v=f03da91dcf";
 
 const $ = (sel, el = document) => el.querySelector(sel);
 const plate = (id) => document.getElementById("plate-" + id);

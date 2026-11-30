@@ -38,6 +38,7 @@ CONV = Converter(TEX_LINES, LABELS, CITES, NUMBERS)
 PAPER_PDF = "https://github.com/ryanjosephkamp/speed-accuracy-tradeoff/blob/main/paper/Kamp-2026-Waiting-weighted.pdf"
 PAPER_SRC = "https://github.com/ryanjosephkamp/speed-accuracy-tradeoff/tree/main/paper"
 PAPER_VERSION = "1.2"   # the version of the paper the book is built against
+AI_USE = "https://github.com/ryanjosephkamp/speed-accuracy-tradeoff/blob/main/AI-USE.md"
 PAPER_REPO = SOURCE["repository"]
 CREDIT = (HERE / "credit.html").read_text()
 
@@ -557,7 +558,7 @@ def shell(*, title, desc, body, depth, leaf, current, bar_title, thumbs_html, sc
 </main>
 {turn}
 <footer class="foot"><div class="foot-inner">
-<p class="src-line">Built against version {PAPER_VERSION} of the paper. <a href="{PAPER_SRC}">The paper's code and figures</a>. <a href="{PAPER_PDF}">Read the paper</a>.</p>
+<p class="src-line">Built against version {PAPER_VERSION} of the paper. <a href="{PAPER_SRC}">The paper's code and figures</a>. <a href="{PAPER_PDF}">Read the paper</a>.<br><a href="{AI_USE}">An independent AI-assisted follow-up; not peer reviewed.</a></p>
 {CREDIT}
 </div></footer>
 <script src="{a}assets/js/thumb-index.js" defer></script>
@@ -706,6 +707,7 @@ def contents_page():
 <p class="kicker">Ryan Kamp</p>
 <h1>{html.escape(book.TITLE)}<span class="sub">{html.escape(book.SUBTITLE)}</span></h1>
 <p class="lede">{inline(book.LEDE)}</p>
+<p class="made-line"><a href="{AI_USE}">An independent AI-assisted follow-up; not peer reviewed.</a></p>
 {byline}</header>
 {film_html()}<section class="sec" id="schedule" aria-labelledby="h-schedule">
 <h2 id="h-schedule">Your schedule</h2>

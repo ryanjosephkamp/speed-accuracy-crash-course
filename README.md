@@ -7,6 +7,9 @@ the browser from the paper's equations: the boundary kernel from its series, the
 their closed forms, decision times sampled from the paper's start law, and the best bound from a dynamic program on an
 evidence grid. A check script holds those computations to the paper's generated numbers and to the paper's own code.
 
+Like the paper, this book was made with AI assistance; see
+[`AI-USE.md`](https://github.com/ryanjosephkamp/speed-accuracy-tradeoff/blob/main/AI-USE.md) in the paper's repository.
+
 ## Layout
 
 | Path | What it holds |

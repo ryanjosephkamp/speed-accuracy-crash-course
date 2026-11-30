@@ -3,10 +3,10 @@
 // the constant-cost problem (the value of a flat bound, the reward g(b) - c b tanh b and its slope), the standing
 // assumption checked on a schedule, and the dynamic program with its value V(t, y) kept on a grid. The page, the
 // worker, and tools/checks/ch03.mjs all import it.
-import { B, Bprime, survival, kappa, rng, OVERSHOOT } from "./kernel.js?v=d73958033e";
-import { belief, grid, score } from "./model.js?v=d73958033e";
-import { costOf, deadlineOf, paramsOf, DRAW_MIN, DRAW_MAX, VIEW } from "./schedules-book.js?v=d73958033e";
-import { dropAt } from "./chart.js?v=d73958033e";
+import { B, Bprime, survival, kappa, rng, OVERSHOOT } from "./kernel.js?v=f03da91dcf";
+import { belief, grid, score } from "./model.js?v=f03da91dcf";
+import { costOf, deadlineOf, paramsOf, DRAW_MIN, DRAW_MAX, VIEW } from "./schedules-book.js?v=f03da91dcf";
+import { dropAt } from "./chart.js?v=f03da91dcf";
 
 export { B, Bprime };
 export const g = (y) => belief(y);
